@@ -87,7 +87,7 @@ const InsectDetectionApp = () => {
  <div className="max-w-4xl mx-auto px-6 py-4">
  <div className="flex items-center space-x-3">
  <Bug className="w-8 h-8 text-green-600" />
- <h1 className="text-2xl font-bold text-green-800">Wingbeats</h1>
+ <h1 className="text-2xl font-bold text-green-800">Farmer Net</h1>
  <span className="text-sm text-green-600 bg-green-100 px-2 py-1 rounded-full">
  Smart Pest Detection for Farmers
  </span>
